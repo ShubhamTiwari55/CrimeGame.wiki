@@ -1,3 +1,21 @@
+## Post 1: Pre-Production
+ Hello Everyone, again... So, its the end of 2024. 
+ 
+And moving forward with next year, there is a lot of work to be do in terms of coding, actually implementing stuff in game, drawing art assets ( they are so many) and general game feel and balance. For now, development will be divided into areas of intrests. 
+
+Like **Engine and Coding**, **Art and World**, **Game design and Balance** and **Story and Philosophy**
+
+As I am developing, I will hop from one side to another as per my interest at that time. 
+This to ensure that i don't feel burn out from just working on one aspect and feeling dread, looking at other areas with too much work. So, for this year, early 2025 I won't be showing much as most work for now is done in design documentation (Yes, Really). Next Post onwards i will show progress on Map and Code.
+
+For now, here are some inspirations for world of this game I choose. and also, absolutely feel free to ask any questions to me or shubham...
+
+![Mt Rainer Views](https://www.mountaineers.org/blog/big-changes-proposed-for-mount-rainier-national-park/@@images/image)
+![Cape of Disappointment](https://www.nps.gov/common/uploads/cropped_image/primary/2BA0686C-DF42-3A50-B1DC802389946565.jpg?width=1600&quality=90&mode=crop)
+![American Deset - Arizona](https://images8.alphacoders.com/111/thumb-1920-1114633.jpg)
+
+ _Date: 31 Dec 2024. Happy New year if u from future._ 
+
 ## Post 0: Beginnings
 
 Hello Everyone... This is a project that was in conception a really long time ago. So, it might take a very long time for this to finish.
