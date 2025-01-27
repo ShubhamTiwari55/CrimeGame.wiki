@@ -1,4 +1,4 @@
-# Redefining the Contour (Redéfinir le Contour)
+## Post 3: Redefining the Contour (Redéfinir le Contour)
 Hello Everyone, again. So, after a month I'm here to show progress made so far in January. And I will be sharing some new changes and ideas for futures.
 
 ### Technical Basis
