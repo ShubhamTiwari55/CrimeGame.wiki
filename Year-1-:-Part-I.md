@@ -1,3 +1,32 @@
+## Post 4: Slow March
+Hello Again... Everyone... Its a long time, since last progress report.. So what is been done in these two months?
+
+### Feburary - Side Project
+  So, I worked on a side project for this entire feburary and late march on a side project. It is a web based offline only game, that runs entirely on client side... 
+
+It might been unnessary, as It is not completed... I might finish probably sometime really later. But it does hold some fundamentals that we will be using for this game, like camera, dialogue trees, Shader Work or Interior Management system etc
+
+![Screenshot (422)](https://github.com/user-attachments/assets/801f445b-74b6-42bd-81c3-2aecd0cb58f9)
+![Screenshot (438)](https://github.com/user-attachments/assets/fabe10c9-7be1-41e4-ac2f-451786277f24)
+
+### March (Last week) - Real Progress
+ So, I did work on some part of editor after january, but also want to layout another fundemantal in the editor and also rendering part - Lighting...
+So, I created some prototypes of some high level concepts i want to use in this game, like Ray tracing (Still working), Multi Pass Rendering (we render game in 480 * 270 natively, then upscale it to 1920 * 1080, and then apply lighting and shader effects), Dynamic Shadows etc...
+
+![Screenshot 2025-03-31 032135](https://github.com/user-attachments/assets/bb5063ce-55d3-41f5-87df-e009956fd876)
+ 
+_Has a almost 3d like shading. For this we use normals from a normal map of ball_
+
+![Screenshot (460)](https://github.com/user-attachments/assets/0afe6b05-5ae5-4c8c-95c1-0e7f39193f59)
+
+_Using ray from light source. We will add more feature like Actual ray tracing techniques like deffering and scattering of light etc_
+
+### What's Next?
+
+We will see next post probably at the end of july, as i will have two months of summer vaction free to work on this. So, progress in april and early may will be slow as I do have other things like acadamics & mini - projects etc to take care.  So, see u next time
+
+_Published Date 31th March 2025_
+
 ## Post 3: Redefining the Contour (Redéfinir le Contour)
 Hello Everyone, again. So, after a month I'm here to show progress made so far in January. And I will be sharing some new changes and ideas for futures.
 
