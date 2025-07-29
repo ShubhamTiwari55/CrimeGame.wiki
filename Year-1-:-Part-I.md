@@ -1,3 +1,37 @@
+## Post 5: Big Time Jump
+Hello Again... Its been a while... lets just see what we did in this 4 month time...
+
+### Development Philosophy changes
+So, I made a big change that made developing and learning the engine much easeir... So, what i did was create a mega project with mini projects inside it which will be used to develope different systems seperatly... one is for world rendering, another is for physics, or animation... This way i can polish each aspect to the best fit, and combine it in the final project to finish a full game... so, that is it for now, lets move on to new additions i made so far...
+
+### World Rendering
+![Screenshot (510)](https://github.com/user-attachments/assets/0b253aac-a9a2-49ea-849e-1052078456a5)
+
+this just a very basic prototype of the forest area and also, world rendering order from taking sprites, and placing them on world grid etc... u will see more updates to it in future
+
+### Physics based Wind - Tree movement
+
+For now its basic and unpolished. But it has the potential. It uses nodes and bones to move each sprites of tree (in this case each branch of tree)
+
+https://github.com/user-attachments/assets/be24e6d1-7da6-466f-9eb7-c6f64ccdc0ec
+
+### Animation and Art Works
+ 
+So, Far some work is begin done on the character animation (in asperite) and building and world (and its assets) (in PixiEditor).
+
+
+![Screenshot (508)](https://github.com/user-attachments/assets/b6f6e785-efa4-4689-b2e0-bd9f58c63e23)
+![Screenshot (509)](https://github.com/user-attachments/assets/b36daa6c-eca1-404b-977d-454836d0a7b5)
+
+
+### Future 
+
+Next Post/Update will be by End of October
+
+_Published Date 29th July 2025_
+
+
+
 ## Post 4: Slow March
 Hello Again... Everyone... Its a long time, since last progress report.. So what is been done in these two months?
 
