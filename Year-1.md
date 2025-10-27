@@ -5,23 +5,25 @@ Hello Again... lets just see what we did in this 3 month time (most of the work 
 So, Current efforts in development has been to work on systems and even more work on laying out the systems. for this post, i have few worthy things to show. for next post in december, i will try to piece together a playable build for first area of the game (Aka Actual world building)
 
 ### Vegetation, Vegetation and Vegetation
-<img width="1270" height="714" alt="Screenshot (6)" src="https://github.com/user-attachments/assets/ee001dc2-f560-444c-a8bb-7067a10dcc4b" />
+<img alt="Screenshot (6)" src="https://github.com/user-attachments/assets/ee001dc2-f560-444c-a8bb-7067a10dcc4b" />
 
  A lot work in art side is being done for vegetation from crops to plants & fauna, as first area of the game will have a lot of greenery, and a lot of emphasis on farming, with depth and complexity for mechanics of rotting past season, rip with various stages like under ripe, ripe and over ripe etc... But at the same time, i don't want to feel so mechanical that it feels like an game disguised as excel work. there is a lot of quality of life , and easy to pick of mechanics to i want to add to the system, like rotting, only happens after a week into next season, marking a smooth shift in seasons etc...
-<img width="953" height="390" alt="log_plants" src="https://github.com/user-attachments/assets/7d618638-cad2-4788-b954-4267b9378738" />
+
+<img alt="log_plants" src="https://github.com/user-attachments/assets/7d618638-cad2-4788-b954-4267b9378738" />
 
  Below are current sprites for Leek and carrot growth stages. I want to introduce variation to crops and also teach how genetics in real life work too. Here we have 4 types of carrots, with multiple colors from orange, violet, yellow and red. From a store bought seeds, u will get orange more consistently, while wild carrot sees offer more diversity. This mostly inspired by how different vegatbles like bell peppers or carrots can be multiple colors. This kinda feature is present in Stardew valley with its flowers like blue jazz, poppey and summer spanges.
-<img width="1221" height="730" alt="log_plants2" src="https://github.com/user-attachments/assets/b843c49c-f245-456e-a982-b3121b5e17d6" />
+
+<img alt="log_plants2" src="https://github.com/user-attachments/assets/b843c49c-f245-456e-a982-b3121b5e17d6" />
 
 ### Editor and Shaders
 
  In programming side, work in done mostly on shader this month, and some on editor with addtitions of Layers, multiple tilesets, and tools (broken but present). In next devlog, i will transform it more, to add save & load, and add a map file type to translate map from editor to game.
 
-<img width="1278" height="753" alt="log_editor" src="https://github.com/user-attachments/assets/3afb023a-ee61-48ab-8311-1dd07b48bc06" />
+<imgalt="log_editor" src="https://github.com/user-attachments/assets/3afb023a-ee61-48ab-8311-1dd07b48bc06" />
 
 Working rain shader, with parameters to control angle, speed, strength, and even sprites and splash particles. and a seperate shader for color grading. I do know that monogame - DesktopGL, the version I currently has strict hlsl limitations like one textCoord per shader or Support up to SM_3_0 etc or aggresive optimizations leads to weird features... so it is hard, but rewarding to work with it. Goal is to expand this system so that this shader system can be used for multiple effects we will need in future like snow, fog, and many weather and effects...
 
-<img width="1269" height="714" alt="Screenshot (8)" src="https://github.com/user-attachments/assets/5d525c70-dab3-43d0-8e74-06c56a731964" />
+<img alt="Screenshot (8)" src="https://github.com/user-attachments/assets/5d525c70-dab3-43d0-8e74-06c56a731964" />
 
 _Published Date 27th October 2025_
 
