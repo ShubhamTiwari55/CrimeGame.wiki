@@ -4,7 +4,7 @@ Hello Again... lets just see what we did in this 3 month time (most of the work 
 ### Development Status
 So, Current efforts in development has been to work on systems and even more work on laying out the systems. for this post, i have few worthy things to show. for next post in december, i will try to piece together a playable build for first area of the game (Aka Actual world building)
 
-# Vegetation, Vegetation and Vegetation
+### Vegetation, Vegetation and Vegetation
 <img width="1270" height="714" alt="Screenshot (6)" src="https://github.com/user-attachments/assets/ee001dc2-f560-444c-a8bb-7067a10dcc4b" />
 
  A lot work in art side is being done for vegetation from crops to plants & fauna, as first area of the game will have a lot of greenery, and a lot of emphasis on farming, with depth and complexity for mechanics of rotting past season, rip with various stages like under ripe, ripe and over ripe etc... But at the same time, i don't want to feel so mechanical that it feels like an game disguised as excel work. there is a lot of quality of life , and easy to pick of mechanics to i want to add to the system, like rotting, only happens after a week into next season, marking a smooth shift in seasons etc...
