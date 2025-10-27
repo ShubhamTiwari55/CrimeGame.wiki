@@ -19,7 +19,7 @@ So, Current efforts in development has been to work on systems and even more wor
 
  In programming side, work in done mostly on shader this month, and some on editor with addtitions of Layers, multiple tilesets, and tools (broken but present). In next devlog, i will transform it more, to add save & load, and add a map file type to translate map from editor to game.
 
-<imgalt="log_editor" src="https://github.com/user-attachments/assets/3afb023a-ee61-48ab-8311-1dd07b48bc06" />
+<img alt="log_editor" src="https://github.com/user-attachments/assets/3afb023a-ee61-48ab-8311-1dd07b48bc06" />
 
 Working rain shader, with parameters to control angle, speed, strength, and even sprites and splash particles. and a seperate shader for color grading. I do know that monogame - DesktopGL, the version I currently has strict hlsl limitations like one textCoord per shader or Support up to SM_3_0 etc or aggresive optimizations leads to weird features... so it is hard, but rewarding to work with it. Goal is to expand this system so that this shader system can be used for multiple effects we will need in future like snow, fog, and many weather and effects...
 
