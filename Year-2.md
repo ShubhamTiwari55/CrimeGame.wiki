@@ -1,3 +1,16 @@
+## Post 08: 
+Hi Again... Its been two months since last update. So lets see what is being done during this time...
+
+### Editor Upgrades
+Most of the work is done for editor. I can create levels, edit them, export/save them...Plus it got big additions like Objects, Tags, Links, Mask layer (Useful for various things like biomes, spawn areas, etc...) , a major UI redesign (Uses child parent system, Reusable for game too) and lots of quality of life features. So most of the bulky engine work is over, and plan is to focus on game side...
+<img alt="image" src="https://github.com/user-attachments/assets/a8165cf4-4133-4055-8f58-3fec05f3d960" />
+
+### Project Clean up and Architectural Changes
+A lot of time is spent on removing the old game architecture (And Gutting majority of old code) and replacing a new UI <-> State <-> Controller System along with ECS (Entity component system. Like Gamestate class holds various sub classes like map, player, asset managers, time system etc...). For next update (Possibly May) I will try to finish work on prototype maps. 
+<img alt="image" src="https://github.com/user-attachments/assets/5d16282b-2663-4a88-9101-bf08a021a831" />
+<img alt="Screenshot (95)" src="https://github.com/user-attachments/assets/31bd579f-72c8-4d17-ae0c-06cd0b5710ca" />
+
+_Published Date 27 March 2026_
 ## Post 007: New Year and New Problems
 
 Hi Everyone... I know, I usally post logs at the end of months, But next one will certainly be at the end of April. So Lets Breakdown what I been doing.
@@ -6,7 +19,6 @@ Hi Everyone... I know, I usally post logs at the end of months, But next one wil
 So, in November, I tore down the entire editor down and Rebuilt it. This time with a stroner Architecture of Editor Data <--> Editor Controller <--> Editor UI, with most important thing for project, Event Bus.
 
 In the Old Architecture, it felt like adding new tools felt like, adding a new mountain but also massivley changing the surrounds just to make sure it fits... This new Architecture is better, as new Features can be added without any rewrites or bugs to older ones, and has good debugging supports...
-
 <img alt="image" src="https://github.com/user-attachments/assets/f0cb264c-87b5-45d2-b3f5-3aad527c2141" />
 
 What it can Do.
